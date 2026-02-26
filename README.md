@@ -7,7 +7,7 @@
 
 - 🌱 Actualmente estoy aprendiendo **python. sql, html, excel, jupyter...**
 
-- 💬 Pregúntame por **Me gustan los animales y soy un puñal por la banda. Me gusta el fútbol.**
+- 💬 **Me gustan los animales y soy un puñal por la banda. Me gusta el fútbol.**
 
 - 📫 Cómo contactarme **eralex1000@gmail.com**
 
